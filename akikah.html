@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuis Fiqih Kelas 9 - Materi Akikah</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f8faf8;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #388e3c;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #388e3c;
+    }
+
+    .question {
+      margin-bottom: 20px;
+    }
+
+    .options label {
+      display: block;
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+
+    button {
+      background-color: #388e3c;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #2e7030;
+    }
+
+    #result {
+      display: none;
+      font-weight: bold;
+      color: #1b4332;
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Kuis Fiqih Kelas 9</h1>
+    <p>Materi: Akikah</p>
+  </header>
+
+  <div class="container">
+    <form id="quizForm">
+      <!-- Soal 1 -->
+      <div class="question">
+        <h2>1. Akikah dilaksanakan sebagai tanda...</h2>
+        <div class="options">
+          <label><input type="radio" name="q1" value="a"> Syukur atas kelahiran anak</label>
+          <label><input type="radio" name="q1" value="b"> Perpisahan keluarga</label>
+          <label><input type="radio" name="q1" value="c"> Kedewasaan seseorang</label>
+          <label><input type="radio" name="q1" value="d"> Awal tahun baru Hijriyah</label>
+        </div>
+      </div>
+
+      <!-- Soal 2 -->
+      <div class="question">
+        <h2>2. Hukum melaksanakan akikah bagi yang mampu adalah...</h2>
+        <div class="options">
+          <label><input type="radio" name="q2" value="a"> Wajib</label>
+          <label><input type="radio" name="q2" value="b"> Sunnah muakkadah</label>
+          <label><input type="radio" name="q2" value="c"> Fardhu kifayah</label>
+          <label><input type="radio" name="q2" value="d"> Mubah</label>
+        </div>
+      </div>
+
+      <!-- Soal 3 -->
+      <div class="question">
+        <h2>3. Jumlah kambing untuk anak laki-laki yang diaqiqahi adalah...</h2>
+        <div class="options">
+          <label><input type="radio" name="q3" value="a"> Satu ekor</label>
+          <label><input type="radio" name="q3" value="b"> Dua ekor</label>
+          <label><input type="radio" name="q3" value="c"> Tiga ekor</label>
+          <label><input type="radio" name="q3" value="d"> Empat ekor</label>
+        </div>
+      </div>
+
+      <!-- Soal 4 -->
+      <div class="question">
+        <h2>4. Jumlah kambing untuk anak perempuan yang diaqiqahi adalah...</h2>
+        <div class="options">
+          <label><input type="radio" name="q4" value="a"> Dua ekor</label>
+          <label><input type="radio" name="q4" value="b"> Empat ekor</label>
+          <label><input type="radio" name="q4" value="c"> Satu ekor</label>
+          <label><input type="radio" name="q4" value="d"> Tiga ekor</label>
+        </div>
+      </div>
+
+      <!-- Soal 5 -->
+      <div class="question">
+        <h2>5. Waktu yang paling utama untuk melaksanakan akikah adalah pada hari ke...</h2>
+        <div class="options">
+          <label><input type="radio" name="q5" value="a"> 3 setelah kelahiran</label>
+          <label><input type="radio" name="q5" value="b"> 5 setelah kelahiran</label>
+          <label><input type="radio" name="q5" value="c"> 7 setelah kelahiran</label>
+          <label><input type="radio" name="q5" value="d"> 10 setelah kelahiran</label>
+        </div>
+      </div>
+
+      <!-- Soal 6 -->
+      <div class="question">
+        <h2>6. Hikmah dari pelaksanaan akikah adalah...</h2>
+        <div class="options">
+          <label><input type="radio" name="q6" value="a"> Memperbanyak makanan</label>
+          <label><input type="radio" name="q6" value="b"> Menunjukkan status sosial</label>
+          <label><input type="radio" name="q6" value="c"> Mendekatkan diri kepada Allah dan berbagi dengan sesama</label>
+          <label><input type="radio" name="q6" value="d"> Menyembelih hewan agar banyak rezeki</label>
+        </div>
+      </div>
+
+      <!-- Soal 7 -->
+      <div class="question">
+        <h2>7. Daging akikah sebaiknya dibagikan dalam keadaan...</h2>
+        <div class="options">
+          <label><input type="radio" name="q7" value="a"> Mentah</label>
+          <label><input type="radio" name="q7" value="b"> Sudah dimasak</label>
+          <label><input type="radio" name="q7" value="c"> Setengah matang</label>
+          <label><input type="radio" name="q7" value="d"> Beku</label>
+        </div>
+      </div>
+
+      <!-- Soal 8 -->
+      <div class="question">
+        <h2>8. Orang yang pertama kali melaksanakan akikah adalah...</h2>
+        <div class="options">
+          <label><input type="radio" name="q8" value="a"> Nabi Adam a.s.</label>
+          <label><input type="radio" name="q8" value="b"> Nabi Musa a.s.</label>
+          <label><input type="radio" name="q8" value="c"> Nabi Muhammad ﷺ untuk dirinya sendiri</label>
+          <label><input type="radio" name="q8" value="d"> Nabi Ibrahim a.s. untuk Ismail</label>
+        </div>
+      </div>
+
+      <!-- Soal 9 -->
+      <div class="question">
+        <h2>9. Hikmah mencukur rambut bayi saat akikah adalah...</h2>
+        <div class="options">
+          <label><input type="radio" name="q9" value="a"> Menghias bayi agar lucu</label>
+          <label><input type="radio" name="q9" value="b"> Membersihkan kepala bayi dari kotoran</label>
+          <label><input type="radio" name="q9" value="c"> Menunjukkan identitas keluarga</label>
+          <label><input type="radio" name="q9" value="d"> Meniru kebiasaan orang Arab</label>
+        </div>
+      </div>
+
+      <!-- Soal 10 -->
+      <div class="question">
+        <h2>10. Hukum orang tua yang tidak mampu melaksanakan akikah adalah...</h2>
+        <div class="options">
+          <label><input type="radio" name="q10" value="a"> Tetap wajib</label>
+          <label><input type="radio" name="q10" value="b"> Tidak berdosa</label>
+          <label><input type="radio" name="q10" value="c"> Berdosa besar</label>
+          <label><input type="radio" name="q10" value="d"> Wajib mengganti dengan sedekah</label>
+        </div>
+      </div>
+
+      <button type="button" onclick="checkAnswers()">Selesai</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function checkAnswers() {
+      const answers = {
+        q1: "a",
+        q2: "b",
+        q3: "b",
+        q4: "c",
+        q5: "c",
+        q6: "c",
+        q7: "b",
+        q8: "c",
+        q9: "b",
+        q10: "b"
+      };
+
+      let score = 0;
+      const form = document.forms["quizForm"];
+
+      for (let key in answers) {
+        if (form[key].value === answers[key]) {
+          score++;
+        }
+      }
+
+      const result = document.getElementById("result");
+      result.style.display = "block";
+      result.innerHTML = `Skor Anda: ${score} dari 10<br><br>` +
+        (score === 10 ? "🌟 Luar biasa! Anda sangat memahami materi akikah." :
+         score >= 7 ? "👍 Bagus! Pemahaman Anda sudah cukup baik." :
+         score >= 4 ? "💡 Cukup, tapi masih perlu belajar lagi." :
+         "📘 Ayo pelajari kembali materi akikah, ya!");
+    }
+  </script>
+
+</body>
+</html>
